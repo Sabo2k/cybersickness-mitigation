@@ -439,42 +439,42 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: 1203864458743579644}
-  - {fileID: 1137770003679651184}
-  - {fileID: 6984768135404926016}
+  - {fileID: 5917799216139716485}
   - {fileID: 3025998180912455004}
-  - {fileID: -8292596316774990117}
-  - {fileID: 6959047124889520264}
-  - {fileID: -2127850163478786968}
-  - {fileID: 1700055073950997132}
+  - {fileID: 2889637729590106485}
+  - {fileID: 2151732097342004691}
   - {fileID: 2021942862939171664}
+  - {fileID: -3835161971411690329}
+  - {fileID: 757403388332945674}
+  - {fileID: -6638361141535041064}
+  - {fileID: 3245242743069327694}
+  - {fileID: -6641702300322726117}
+  - {fileID: -801662452453195718}
+  - {fileID: -6621496893121065031}
+  - {fileID: -5372452321915632157}
+  - {fileID: -7347257005801879898}
+  - {fileID: 6205656918326679256}
+  - {fileID: 6413909166142364069}
+  - {fileID: -8292596316774990117}
+  - {fileID: -7951207705519965628}
+  - {fileID: -8173830303729403192}
+  - {fileID: 1665174119259143652}
+  - {fileID: 6984768135404926016}
+  - {fileID: 1700055073950997132}
+  - {fileID: 6959047124889520264}
   - {fileID: -6392841613413235852}
   - {fileID: -8466148237574875779}
-  - {fileID: -3835161971411690329}
-  - {fileID: 2151732097342004691}
-  - {fileID: -5327769268697530784}
-  - {fileID: -1564416424279683117}
-  - {fileID: -7951207705519965628}
-  - {fileID: -5372452321915632157}
-  - {fileID: -6621496893121065031}
-  - {fileID: 9037141380198092950}
-  - {fileID: 3245242743069327694}
-  - {fileID: 2889637729590106485}
-  - {fileID: 5917799216139716485}
-  - {fileID: 6205656918326679256}
-  - {fileID: -6641702300322726117}
-  - {fileID: -7347257005801879898}
-  - {fileID: -6313548615306470379}
-  - {fileID: 1665174119259143652}
-  - {fileID: -8173830303729403192}
-  - {fileID: -872854569726722103}
-  - {fileID: 757403388332945674}
-  - {fileID: -6887501633727718213}
-  - {fileID: 6722519805243887813}
-  - {fileID: 6413909166142364069}
-  - {fileID: -801662452453195718}
-  - {fileID: -6638361141535041064}
+  - {fileID: -2127850163478786968}
   - {fileID: -6729914421653585658}
+  - {fileID: -6887501633727718213}
+  - {fileID: 1137770003679651184}
+  - {fileID: -6313548615306470379}
+  - {fileID: -5327769268697530784}
+  - {fileID: -872854569726722103}
+  - {fileID: 1203864458743579644}
+  - {fileID: 9037141380198092950}
+  - {fileID: 6722519805243887813}
+  - {fileID: -1564416424279683117}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -745,13 +745,13 @@ MonoBehaviour:
   - {fileID: -674142424574636055}
   customLoaderName: 
   m_renderMode: 1
-  m_latencyOptimization: 0
+  m_latencyOptimization: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
     m_List: 00000000i
   m_depthSubmissionMode: 0
   m_spacewarpMotionVectorTextureFormat: 0
-  m_optimizeBufferDiscards: 0
+  m_optimizeBufferDiscards: 1
   m_symmetricProjection: 0
   m_optimizeMultiviewRenderRegions: 0
   m_multiviewRenderRegionsOptimizationMode: 0
@@ -793,7 +793,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4710975c7840e7d499bbb3757c22b0a5, type: 3}
   m_Name: MetaXRSubsampledLayout Android
   m_EditorClassIdentifier: Oculus.VR::Meta.XR.MetaXRSubsampledLayout
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta XR Subsampled Layout
   version: 0.0.1
   featureIdInternal: com.meta.openxr.feature.subsampledLayout
@@ -1003,7 +1003,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: feeef8d85de8db242bdda70cc7ff5acd, type: 3}
   m_Name: OculusTouchControllerProfile Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.OculusTouchControllerProfile
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Oculus Touch Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.oculustouch
@@ -1302,7 +1302,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f647cc0545697264a9878224faada6d5, type: 3}
   m_Name: MetaQuestFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR.Features.MetaQuestSupport::UnityEngine.XR.OpenXR.Features.MetaQuestSupport.MetaQuestFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta Quest Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.metaquest
@@ -1513,7 +1513,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e314dfef9af0904e80129bcc0a79361, type: 3}
   m_Name: HandTracking Android
   m_EditorClassIdentifier: Unity.XR.Hands::UnityEngine.XR.Hands.OpenXR.HandTracking
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Hand Tracking Subsystem
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.handtrackingsubsystem
