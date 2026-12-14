@@ -147,13 +147,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 470266942}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.20876522, z: 0, w: 0.97796583}
-  m_LocalPosition: {x: 5.8, y: 0, z: 4.601}
+  m_LocalRotation: {x: 0, y: 0.02704931, z: 0, w: 0.99963415}
+  m_LocalPosition: {x: 0.45, y: 0.6, z: -2.13}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1777009839}
-  m_LocalEulerAnglesHint: {x: 0, y: 24.1, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 3.1, z: 0}
 --- !u!114 &470266944
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -371,6 +371,298 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
+--- !u!1 &604781095
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 604781097}
+  - component: {fileID: 604781096}
+  m_Layer: 0
+  m_Name: Spline
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &604781096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 604781095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dab5c7d4c32e743048dfca98e2d5914f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineContainer
+  m_Spline:
+    m_EditModeType: 1
+    m_Knots: []
+    m_MetaData: []
+    m_Closed: 0
+    m_IntData:
+      m_Data: []
+    m_FloatData:
+      m_Data: []
+    m_Float4Data:
+      m_Data: []
+    m_ObjectData:
+      m_Data: []
+  m_Splines:
+  - m_EditModeType: 1
+    m_Knots:
+    - Position:
+        x: 0
+        y: 1.3955846
+        z: -0.001657486
+      TangentIn:
+        x: -0
+        y: -0
+        z: -1.2725697
+      TangentOut:
+        x: 0
+        y: 0
+        z: 1.2725697
+      Rotation:
+        value:
+          x: 0.0029715619
+          y: 0.3272389
+          z: -0.0010246669
+          w: 0.94493645
+    - Position:
+        x: 7.870001
+        y: 1.3155845
+        z: 9.998344
+      TangentIn:
+        x: -0
+        y: -0
+        z: -4.9966073
+      TangentOut:
+        x: 0
+        y: 0
+        z: 7.361647
+      Rotation:
+        value:
+          x: -0.0011404185
+          y: 0.39720678
+          z: 0.00050714915
+          w: 0.91772825
+    - Position:
+        x: 30.61
+        y: 1.6255845
+        z: 25.67834
+      TangentIn:
+        x: -0
+        y: -0
+        z: -7.9812713
+      TangentOut:
+        x: 0
+        y: 0
+        z: 6.547583
+      Rotation:
+        value:
+          x: 0.001322074
+          y: 0.338086
+          z: -0.0005124136
+          w: 0.9411142
+    - Position:
+        x: 38.06
+        y: 1.3155845
+        z: 42.70834
+      TangentIn:
+        x: -0
+        y: -0
+        z: -6.476369
+      TangentOut:
+        x: 0
+        y: 0
+        z: 7.3327847
+      Rotation:
+        value:
+          x: 0.0031224163
+          y: 0.29116395
+          z: -0.0009951567
+          w: 0.95666754
+    - Position:
+        x: 54.64
+        y: 1.4055846
+        z: 59.828342
+      TangentIn:
+        x: -0
+        y: -0
+        z: -8.291117
+      TangentOut:
+        x: 0
+        y: 0
+        z: 9.049165
+      Rotation:
+        value:
+          x: 0.0028785858
+          y: 0.37563273
+          z: -0.0011687902
+          w: 0.9267634
+    - Position:
+        x: 74.42
+        y: 0.94558465
+        z: 80.18834
+      TangentIn:
+        x: -0
+        y: -0
+        z: -10.157373
+      TangentOut:
+        x: 0
+        y: 0
+        z: 12.248825
+      Rotation:
+        value:
+          x: -0.0024482973
+          y: 0.46211615
+          z: 0.005994366
+          w: 0.8867957
+    - Position:
+        x: 112.09
+        y: 2.4155846
+        z: 97.01834
+      TangentIn:
+        x: -0
+        y: -0
+        z: -12.063074
+      TangentOut:
+        x: 0
+        y: 0
+        z: 9.449527
+      Rotation:
+        value:
+          x: -0.020101551
+          y: 0.56575316
+          z: 0.03900938
+          w: 0.82340604
+    - Position:
+        x: 135.99718
+        y: 5.418585
+        z: 104.842285
+      TangentIn:
+        x: -0
+        y: -0
+        z: -7.7193084
+      TangentOut:
+        x: 0
+        y: 0
+        z: 7.630969
+      Rotation:
+        value:
+          x: -0.021804126
+          y: 0.41451555
+          z: 0.009953697
+          w: 0.9097265
+    - Position:
+        x: 146.94798
+        y: 4.6655846
+        z: 127.03284
+      TangentIn:
+        x: -0
+        y: -0
+        z: -7.953221
+      TangentOut:
+        x: 0
+        y: 0
+        z: 10.423374
+      Rotation:
+        value:
+          x: 0.0074755265
+          y: -0.049032077
+          z: 0.047375817
+          w: 0.997645
+    - Position:
+        x: 121.12102
+        y: 4.5455847
+        z: 160.81439
+      TangentIn:
+        x: -0
+        y: -0
+        z: -9.193451
+      TangentOut:
+        x: 0
+        y: 0
+        z: 8.232885
+      Rotation:
+        value:
+          x: 0.026476054
+          y: -0.668843
+          z: -0.007463888
+          w: 0.74289465
+    - Position:
+        x: 95.28989
+        y: 3.2675846
+        z: 138.58737
+      TangentIn:
+        x: -0
+        y: -0
+        z: -3.410163
+      TangentOut:
+        x: 0
+        y: 0
+        z: 3.410163
+      Rotation:
+        value:
+          x: -0.0381393
+          y: 0.90798634
+          z: -0.00311077
+          w: -0.41724873
+    m_MetaData:
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    - Mode: 0
+      Tension: 0.5
+    m_Closed: 0
+    m_IntData:
+      m_Data: []
+    m_FloatData:
+      m_Data: []
+    m_Float4Data:
+      m_Data: []
+    m_ObjectData:
+      m_Data: []
+  m_Knots:
+    m_KnotsLink: []
+--- !u!4 &604781097
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 604781095}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.0022689488, z: 0, w: 0.99999744}
+  m_LocalPosition: {x: 23, y: 0.49441543, z: 22.741657}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0.26, z: 0}
 --- !u!1 &805005318
 GameObject:
   m_ObjectHideFlags: 0
@@ -382,6 +674,7 @@ GameObject:
   - component: {fileID: 805005321}
   - component: {fileID: 805005320}
   - component: {fileID: 805005319}
+  - component: {fileID: 805005322}
   m_Layer: 0
   m_Name: XR Origin (VR)
   m_TagString: Untagged
@@ -428,14 +721,37 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 805005318}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.13900028, z: 0, w: 0.9902924}
-  m_LocalPosition: {x: 13.16, y: 1.89, z: 13.5}
+  m_LocalRotation: {x: 0.0029738988, y: 0.32509464, z: -0.0010179267, w: 0.94567627}
+  m_LocalPosition: {x: 23.000008, y: 1.89, z: 22.74}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1777009839}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 15.98, z: 0}
+  m_LocalEulerAnglesHint: {x: 0.36, y: -119.5, z: 0}
+--- !u!114 &805005322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805005318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
+  m_Target: {fileID: 604781096}
+  m_PlayOnAwake: 1
+  m_LoopMode: 0
+  m_Method: 1
+  m_Duration: 141.53061
+  m_MaxSpeed: 2
+  m_EasingMode: 0
+  m_AlignmentMode: 1
+  m_ObjectForwardAxis: 2
+  m_ObjectUpAxis: 1
+  m_StartOffset: 0
 --- !u!1 &1115090250
 GameObject:
   m_ObjectHideFlags: 0
@@ -696,3 +1012,4 @@ SceneRoots:
   - {fileID: 1115090253}
   - {fileID: 805005321}
   - {fileID: 2137112424}
+  - {fileID: 604781097}
