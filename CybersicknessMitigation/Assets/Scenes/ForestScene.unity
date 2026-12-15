@@ -720,6 +720,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 503358095}
+    - targetCorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 503358097}
     - targetCorrespondingSourceObject: {fileID: 1767192433, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 503358096}
@@ -801,6 +804,45 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &503358097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 503358093}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c0108526e0a7c74a843cf323d518c87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ComfortCabin
+  cabinEnabled: 1
+  toggleKey: 17
+  head: {fileID: 0}
+  style: 2
+  glassColor: {r: 0.30980393, g: 0.75686276, b: 0.70980394, a: 1}
+  frameColor: {r: 0.16862746, g: 0.18431373, b: 0.2, a: 1}
+  floorColor: {r: 0.2, g: 0.21960784, b: 0.23921569, a: 1}
+  frameWidth: 0.04
+  sideMullions: 1
+  wallOpacity: 0.5
+  floorOpacity: 0.85
+  cabinSize: {x: 1.6, y: 2.4, z: 1.6}
+  wallThickness: 0.02
+  eyeHeightInCabin: 1.4
+  windowWidth: 0.9
+  windowHeight: 0.6
+  followHeadYaw: 1
+  adaptiveWindow: 0
+  minWindowScale: 0.6
+  speedForMinWindow: 3
+  moveThreshold: 0.1
+  fadeInTime: 0.4
+  fadeOutTime: 0.8
+  alwaysVisibleWhenEnabled: 0
+  enableTestDrive: 0
+  testDriveSpeed: 2
+  testTurnSpeed: 45
 --- !u!1 &604781095
 GameObject:
   m_ObjectHideFlags: 0
