@@ -27,6 +27,12 @@ public class ComfortCabin : MonoBehaviour
 #if ENABLE_INPUT_SYSTEM
     [Tooltip("Taste auf der PC-Tastatur, um die Kabine während der Studie an/aus zu schalten.")]
     public Key toggleKey = Key.C;
+
+    [Tooltip("Controller-Knopf zum An-/Ausschalten der Kabine (für die Studie ausschalten).")]
+    public bool useControllerToggle = true;
+
+    [Tooltip("Eingabepfad des Knopfes. Rechts A: <XRController>{RightHand}/primaryButton, links X: <XRController>{LeftHand}/primaryButton")]
+    public string controllerBinding = "<XRController>{RightHand}/primaryButton";
 #endif
 
     [Header("Referenzen")]
@@ -121,6 +127,11 @@ public class ComfortCabin : MonoBehaviour
     public float CurrentAlpha => alpha;
 
     Transform root;
+
+    #if ENABLE_INPUT_SYSTEM
+        InputAction controllerToggle;
+    #endif
+
     Material glassMaterial, frameMaterial, floorMaterial;
     Renderer[] renderers;
 
@@ -144,6 +155,31 @@ public class ComfortCabin : MonoBehaviour
     {
         ApplyStylePreset();
     }
+
+#if ENABLE_INPUT_SYSTEM
+    void OnEnable()
+    {
+        if (!useControllerToggle) return;
+        controllerToggle = new InputAction("CabinToggle", InputActionType.Button, controllerBinding);
+        controllerToggle.performed += OnControllerToggle;
+        controllerToggle.Enable();
+    }
+
+    void OnDisable()
+    {
+        if (controllerToggle == null) return;
+        controllerToggle.performed -= OnControllerToggle;
+        controllerToggle.Disable();
+        controllerToggle.Dispose();
+        controllerToggle = null;
+    }
+
+    void OnControllerToggle(InputAction.CallbackContext ctx)
+    {
+        cabinEnabled = !cabinEnabled;
+        Debug.Log("[ComfortCabin] Kabine " + (cabinEnabled ? "AN" : "AUS"));
+    }
+#endif
 
     void Start()
     {
